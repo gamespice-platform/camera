@@ -1,4 +1,4 @@
-[![Camera - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/140-gs-camera)
+[![Camera - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/camera/main/docs/banner.png)](https://moddingcommunity.com/a/140-gs-camera)
 
 Godot 4.7+ addon for cameras: first person, third person, orbit and spectator rigs, a collision-aware spring arm, smoothing, field-of-view rules and shake applied from values GameSpice FX computes. Part of the [GameSpice](https://github.com/gamespice-platform) family. It needs only [GameSpice Core](https://github.com/gamespice-platform/core).
 
