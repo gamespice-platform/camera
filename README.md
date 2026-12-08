@@ -6,10 +6,26 @@ This GameSpice addon is MIT licensed and built with Claude Code. It has a headle
 
 This first slice is the rules every rig shares, as pure functions and small state objects: frame-rate independent smoothing, field-of-view rules (speed widening, aim zoom, clamps, vertical and horizontal conversion) and the maths of an orbit camera. The collision-aware spring arm is GameSpice Core's `GSCameraBoom`, and this addon builds on it rather than copying it.
 
-## Install
+## Install / Getting started
 
 1. Copy `addons/gs_camera/` and `addons/gs_core/` into your project.
 2. Enable gs-camera in *Project > Project Settings > Plugins*.
+
+```bash
+git clone https://github.com/gamespice-platform/camera
+cp -r camera/addons/gs_camera your-project/addons/   # then enable the plugin
+```
+
+## What it does
+
+| Class | What it does |
+| --- | --- |
+| `GSCameraConfig` | Every tunable of the camera rules. |
+| `GSCameraFov` | The field-of-view rules as pure functions: widen with speed, narrow while aiming, clamp, and convert between the vertical and horizontal angle. |
+| `GSCameraFreeLook` | The controls of a roaming camera: yaw, pitch and a position, moved by a game's own input (spectator roam, flythrough, debug camera). |
+| `GSCameraOrbit` | The state and maths of an orbit or third-person camera around a pivot: yaw, pitch, distance and a shoulder offset, with the clamps from [GSCameraConfig]. |
+| `GSCameraSmoothing` | Frame-rate independent smoothing as pure functions: the same half life gives the same motion at 30 and at 240 frames per second. |
+| `GSCameraZoom2D` | The three things a 2D follow camera must do and that interact: follow a target, zoom with its size, and stay inside the arena. |
 
 ## Quick start
 
@@ -113,6 +129,10 @@ Every game in the collection vendors it:
 - [Look At Me](https://zeesgames.com/look-at-me)
 
 The whole collection is at [zeesgames.com](https://zeesgames.com).
+
+## Documentation
+
+- [`docs/rigs.md`](docs/rigs.md): Rig maths.
 
 ## Status
 
