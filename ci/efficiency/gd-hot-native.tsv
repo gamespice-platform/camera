@@ -1,0 +1,27 @@
+# gd-native
+# Baselines only shrink: scripts/<gate> --update lowers or drops entries and refuses to add.
+addons/gs_camera/core/gs_camera_config.gd::cli_prefix::hot_gdscript	1
+addons/gs_camera/core/gs_camera_config.gd::env_prefix::hot_gdscript	1
+addons/gs_camera/core/gs_camera_fov.gd::clamp_fov::hot_gdscript	4
+addons/gs_camera/core/gs_camera_fov.gd::target::hot_gdscript	9
+addons/gs_camera/core/gs_camera_fov.gd::to_horizontal::hot_gdscript	1
+addons/gs_camera/core/gs_camera_fov.gd::to_vertical::hot_gdscript	1
+addons/gs_camera/core/gs_camera_free_look.gd::get_basis::hot_gdscript	1
+addons/gs_camera/core/gs_camera_free_look.gd::get_transform::hot_gdscript	1
+addons/gs_camera/core/gs_camera_free_look.gd::look::hot_gdscript	2
+addons/gs_camera/core/gs_camera_free_look.gd::seed_from::hot_gdscript	4
+addons/gs_camera/core/gs_camera_free_look.gd::step::hot_gdscript	11
+addons/gs_camera/core/gs_camera_orbit.gd::look::hot_gdscript	2
+addons/gs_camera/core/gs_camera_orbit.gd::offset::hot_gdscript	2
+addons/gs_camera/core/gs_camera_orbit.gd::shake_offset::hot_gdscript	1
+addons/gs_camera/core/gs_camera_orbit.gd::transform_at::hot_gdscript	2
+addons/gs_camera/core/gs_camera_orbit.gd::zoom::hot_gdscript	3
+addons/gs_camera/core/gs_camera_smoothing.gd::blend::hot_gdscript	3
+addons/gs_camera/core/gs_camera_smoothing.gd::damp::hot_gdscript	1
+addons/gs_camera/core/gs_camera_smoothing.gd::damp_angle::hot_gdscript	1
+addons/gs_camera/core/gs_camera_smoothing.gd::damp_vec2::hot_gdscript	1
+addons/gs_camera/core/gs_camera_smoothing.gd::damp_vec3::hot_gdscript	1
+addons/gs_camera/core/gs_camera_zoom_2d.gd::clamp_centre::hot_gdscript	8
+addons/gs_camera/core/gs_camera_zoom_2d.gd::follow::hot_gdscript	1
+addons/gs_camera/core/gs_camera_zoom_2d.gd::half_extent::hot_gdscript	1
+addons/gs_camera/core/gs_camera_zoom_2d.gd::zoom_for::hot_gdscript	7
