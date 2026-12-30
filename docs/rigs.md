@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # Rig maths
 
 Everything here is pure: values in, values out, no nodes and no clock, so a game's own camera node applies the result.
