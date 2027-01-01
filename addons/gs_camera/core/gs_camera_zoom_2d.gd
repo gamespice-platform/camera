@@ -7,6 +7,7 @@ extends RefCounted
 
 
 ## The zoom for a target of [param radius]: falls as radius to `zoom_2d_exponent`, clamped. A radius of 0 or a reference of 0 returns [param base_zoom].
+# hot-script: hook asked only for a subclass that overrides it. Per-tick work here: WRITE IT IN RUST.
 static func zoom_for(cfg: GSCameraConfig, radius: float, base_zoom: float = 1.0) -> float:
 	if cfg.zoom_2d_reference <= 0.0 or radius <= 0.0:
 		return base_zoom
