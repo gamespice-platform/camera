@@ -6,11 +6,6 @@ addons/gs_camera/core/gs_camera_fov.gd::clamp_fov::hot_gdscript	4
 addons/gs_camera/core/gs_camera_fov.gd::target::hot_gdscript	9
 addons/gs_camera/core/gs_camera_fov.gd::to_horizontal::hot_gdscript	1
 addons/gs_camera/core/gs_camera_fov.gd::to_vertical::hot_gdscript	1
-addons/gs_camera/core/gs_camera_free_look.gd::get_basis::hot_gdscript	1
-addons/gs_camera/core/gs_camera_free_look.gd::get_transform::hot_gdscript	1
-addons/gs_camera/core/gs_camera_free_look.gd::look::hot_gdscript	2
-addons/gs_camera/core/gs_camera_free_look.gd::seed_from::hot_gdscript	4
-addons/gs_camera/core/gs_camera_free_look.gd::step::hot_gdscript	11
 addons/gs_camera/core/gs_camera_orbit.gd::look::hot_gdscript	2
 addons/gs_camera/core/gs_camera_orbit.gd::offset::hot_gdscript	2
 addons/gs_camera/core/gs_camera_orbit.gd::shake_offset::hot_gdscript	1
